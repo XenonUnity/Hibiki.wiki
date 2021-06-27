@@ -1,2 +1,2 @@
 # Invite Hibiki
-https://dsc.gg/hibiki
+[Hibiki](https://dsc.gg/hibiki)

@@ -1,1 +1,0 @@
-Check cog created by Dav (https://github.com/Dav-Git/Dav-Cogs)

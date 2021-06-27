@@ -1,1 +1,1 @@
-Hibiki is an instance of the Red Discord bot [Red Github](https://github.com/Cog-Creators/Red-DiscordBot) ∣ [Red Docs](https://docs.discord.red/en/stable/index.html)
+Hibiki is an instance of the Red Discord bot [Red Github](https://github.com/Cog-Creators/Red-DiscordBot) ∣ [Red Docs](https://docs.discord.red/en/stable/index.html) ∣ [Primary Discord Server](https://discord.gg/red) ∣ [Cog Support Server](https://discord.gg/GET4DVk)
